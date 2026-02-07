@@ -1,0 +1,176 @@
+body{
+    margin: 15px;
+}
+.round-image-and-h6{
+    display: flex;
+    flex-direction: row;
+    color: black;
+    font-size: 25px;
+}
+.round-image-div{
+    
+    display: flex;
+    justify-content: center;   
+}
+.round-image-div img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+h6{
+    margin-top: 25px;
+    padding-left: 5px;
+}
+.My{
+    color: #05bef7;
+}
+.navbar{
+    position: absolute;
+    right: 0;
+    top: -10;
+    margin-top: -60px;
+    margin-right: 15px;
+}
+.navbar a{
+    padding-left: 10px;
+    text-decoration: none;
+    font-size: 17px;
+    opacity: 0.6;
+    color: black;
+    font-weight: 900;
+
+}
+.navbar a:hover{
+    opacity: 1;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    padding-top: 70px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.what-i-do{
+    display: block;
+    margin-top: 70px;
+}
+.what-i-do h2{
+    font-size: 40px;
+}
+.what-i-do h3{
+    font-size: 30px;
+}
+.what-i-do p{
+    word-spacing: 5px;
+}
+.p-span{
+    color: #05bef7;
+}
+.image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 450px;
+}
+.profile-img{
+    width: 100%;
+    height: 100%;
+}
+.footer{
+    margin-top: 20px;
+    background-color: rgba(22, 20, 20, 0.89);
+    display: block;
+}
+.footer p{
+    text-align: center;
+    font-size: 16px;
+    color: aliceblue;
+}
+
+
+
+/* projects page */
+.projects{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.project1{
+    border: 2px solid #05bef7;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 20px;
+}
+.project1 h4{
+    text-align: center;
+}
+.project1-img{
+    width: 140px;
+    height: 150px;
+}
+.project1-img img{
+    width: 100%;
+    height: 100%;
+}
+
+/* Hobbies */
+
+.hobbies-row1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.hobbies1{
+    border: 2px solid #05bef7;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 20px;
+    
+}
+.hobbies1-img{
+     display: flex;
+    justify-content: center;   
+}
+.img-hobbies1-no h4{
+    text-align: center;
+}
+
+/* contact me */
+
+.contact-header{
+    text-align: center;
+    padding: 40px;
+}
+input[type=text], select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical;
+}
+
+input[type=submit] {
+  background-color: #0497aa;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 25px;
+  font-weight: 1000;
+}
+
+input[type=submit]:hover {
+  background-color: #4592a0;
+}
+
+.container {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
